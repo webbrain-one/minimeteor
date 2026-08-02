@@ -111,6 +111,7 @@ chown -R ${USERNAME} ${USERHOME}/bundle-alpine
 
 echo ${INFO} Installing NPM build dependencies
 cd ${USERHOME}/bundle-alpine/programs/server
+${SUDO} npm install -g npm
 ${SUDO} npm install
 
 echo ${INFO} Copying bundle to temp directory from inside of the build container
